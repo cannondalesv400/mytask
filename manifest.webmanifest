@@ -1,0 +1,9 @@
+{
+  "name": "マイタスク",
+  "short_name": "マイタスク",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#f5f6fa",
+  "theme_color": "#4f7cff",
+  "lang": "ja"
+}
